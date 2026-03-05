@@ -1,0 +1,10 @@
+{"timestamp":"2026-02-28T04:48:48.393133Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-02-28T04:48:48.397210Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/30days.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-02-28T04:48:48.539924Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-02-28T04:48:48.541274Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-02-28T04:48:48.542916Z","level":"info","event":"Current task name:calculate_stats","logger":"task.stdout"}
+{"timestamp":"2026-02-28T04:48:48.543876Z","level":"info","event":"Dag name:30_days","logger":"task.stdout"}
+{"timestamp":"2026-02-28T04:48:48.954507Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-02-28T04:48:49.580589Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-02-28T04:48:49.588526Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-02-28T04:48:49.595820Z","level":"info","event":"Task operator:<Task(PythonOperator): calculate_stats>","logger":"task.stdout"}

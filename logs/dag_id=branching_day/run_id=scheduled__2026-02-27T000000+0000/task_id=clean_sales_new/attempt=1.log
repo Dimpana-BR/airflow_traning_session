@@ -1,0 +1,13 @@
+{"timestamp":"2026-02-27T06:03:48.864109Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-02-27T06:03:48.873760Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/branching_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-02-27T06:03:48.951867Z","level":"warning","event":"The `airflow.utils.timezone.datetime` attribute is deprecated. Please use `'airflow.sdk.timezone.datetime'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/branching_dag.py","lineno":11,"logger":"py.warnings"}
+{"timestamp":"2026-02-27T06:03:48.952902Z","level":"warning","event":"The `airflow.utils.timezone.datetime` attribute is deprecated. Please use `'airflow.sdk.timezone.datetime'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/branching_dag.py","lineno":12,"logger":"py.warnings"}
+{"timestamp":"2026-02-27T06:03:49.071024Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-02-27T06:03:49.073335Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-02-27T06:03:49.074566Z","level":"info","event":"Current task name:clean_sales_new","logger":"task.stdout"}
+{"timestamp":"2026-02-27T06:03:49.076329Z","level":"info","event":"Dag name:branching_day","logger":"task.stdout"}
+{"timestamp":"2026-02-27T06:03:49.078999Z","level":"info","event":"Cleaning new sales data","logger":"task.stdout"}
+{"timestamp":"2026-02-27T06:03:49.079337Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-02-27T06:03:49.182948Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-02-27T06:03:49.184763Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-02-27T06:03:49.187397Z","level":"info","event":"Task operator:<Task(PythonOperator): clean_sales_new>","logger":"task.stdout"}

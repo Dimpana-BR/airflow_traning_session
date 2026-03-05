@@ -1,0 +1,2 @@
+{"timestamp":"2026-03-02T08:01:12.790392Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/talkflow_api.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-02T08:01:13.065511Z","level":"warning","event":"The `airflow.operators.empty.EmptyOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.empty.EmptyOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/talkflow_api.py","lineno":3,"logger":"py.warnings"}

@@ -1,0 +1,22 @@
+{"timestamp":"2026-02-26T06:51:30.468153Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-02-26T06:51:30.470402Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/download_rocket_launch.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-02-26T06:51:30.485560Z","level":"warning","event":"The `airflow.operators.bash.BashOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.bash.BashOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/download_rocket_launch.py","lineno":7,"logger":"py.warnings"}
+{"timestamp":"2026-02-26T06:51:30.485725Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/download_rocket_launch.py","lineno":8,"logger":"py.warnings"}
+{"timestamp":"2026-02-26T06:51:30.522974Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-02-26T06:51:30.523598Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-02-26T06:51:30.524151Z","level":"info","event":"Current task name:get_pictures","logger":"task.stdout"}
+{"timestamp":"2026-02-26T06:51:30.524775Z","level":"info","event":"Dag name:download_rocket_launch","logger":"task.stdout"}
+{"timestamp":"2026-02-26T06:51:32.900902Z","level":"info","event":"Downloaded image to /opt/airflow/images/falcon2520925_image_20221009234147.png","logger":"task.stdout"}
+{"timestamp":"2026-02-26T06:51:35.270856Z","level":"info","event":"Downloaded image to /opt/airflow/images/electron_image_20190705175640.jpeg","logger":"task.stdout"}
+{"timestamp":"2026-02-26T06:51:38.329409Z","level":"info","event":"Downloaded image to /opt/airflow/images/falcon2520925_image_20221009234147.png","logger":"task.stdout"}
+{"timestamp":"2026-02-26T06:51:40.616960Z","level":"info","event":"Downloaded image to /opt/airflow/images/firefly_alpha_l_image_20240605174156.jpeg","logger":"task.stdout"}
+{"timestamp":"2026-02-26T06:51:42.834153Z","level":"info","event":"Downloaded image to /opt/airflow/images/falcon2520925_image_20221009234147.png","logger":"task.stdout"}
+{"timestamp":"2026-02-26T06:51:45.057784Z","level":"info","event":"Downloaded image to /opt/airflow/images/falcon2520925_image_20221009234147.png","logger":"task.stdout"}
+{"timestamp":"2026-02-26T06:51:47.315629Z","level":"info","event":"Downloaded image to /opt/airflow/images/falcon2520925_image_20221009234147.png","logger":"task.stdout"}
+{"timestamp":"2026-02-26T06:51:49.592868Z","level":"info","event":"Downloaded image to /opt/airflow/images/falcon2520925_image_20221009234147.png","logger":"task.stdout"}
+{"timestamp":"2026-02-26T06:51:51.719325Z","level":"info","event":"Downloaded image to /opt/airflow/images/falcon_9_image_20230807133459.jpeg","logger":"task.stdout"}
+{"timestamp":"2026-02-26T06:51:54.104007Z","level":"info","event":"Downloaded image to /opt/airflow/images/falcon2520925_image_20221009234147.png","logger":"task.stdout"}
+{"timestamp":"2026-02-26T06:51:54.107093Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-02-26T06:51:54.148149Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-02-26T06:51:54.149782Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-02-26T06:51:54.150907Z","level":"info","event":"Task operator:<Task(PythonOperator): get_pictures>","logger":"task.stdout"}

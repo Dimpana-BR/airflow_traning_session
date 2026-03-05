@@ -1,0 +1,16 @@
+{"timestamp":"2026-03-05T05:49:53.585871Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-05T05:49:53.647089Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/branching_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-05T05:49:54.307543Z","level":"warning","event":"The `airflow.utils.timezone.datetime` attribute is deprecated. Please use `'airflow.sdk.timezone.datetime'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/branching_dag.py","lineno":11,"logger":"py.warnings"}
+{"timestamp":"2026-03-05T05:49:54.308462Z","level":"warning","event":"The `airflow.utils.timezone.datetime` attribute is deprecated. Please use `'airflow.sdk.timezone.datetime'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/branching_dag.py","lineno":12,"logger":"py.warnings"}
+{"timestamp":"2026-03-05T05:49:56.159694Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-03-05T05:49:56.176865Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-03-05T05:49:56.195315Z","level":"info","event":"Current task name:pick_erp_system","logger":"task.stdout"}
+{"timestamp":"2026-03-05T05:49:56.215480Z","level":"info","event":"Dag name:branching_day","logger":"task.stdout"}
+{"timestamp":"2026-03-05T05:49:56.283520Z","level":"info","event":"Done. Returned value was: fetch_sales_new","logger":"airflow.task.operators.airflow.providers.standard.operators.python.BranchPythonOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-03-05T05:49:56.285788Z","level":"info","event":"Branch into fetch_sales_new","logger":"airflow.task.operators.airflow.providers.standard.operators.python.BranchPythonOperator","filename":"branch.py","lineno":44}
+{"timestamp":"2026-03-05T05:49:56.302882Z","level":"info","event":"Following branch {'fetch_sales_new'}","logger":"airflow.task.operators.airflow.providers.standard.operators.python.BranchPythonOperator","filename":"skipmixin.py","lineno":146}
+{"timestamp":"2026-03-05T05:49:56.319900Z","level":"info","event":"Skipping tasks [('fetch_sales_old', -1)]","logger":"airflow.task.operators.airflow.providers.standard.operators.python.BranchPythonOperator","filename":"skipmixin.py","lineno":185}
+{"timestamp":"2026-03-05T05:50:00.801593Z","level":"info","event":"Skipping downstream tasks.","logger":"task","filename":"task_runner.py","lineno":1083}
+{"timestamp":"2026-03-05T05:50:02.813140Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-03-05T05:50:02.879693Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-03-05T05:50:02.920013Z","level":"info","event":"Task operator:<Task(BranchPythonOperator): pick_erp_system>","logger":"task.stdout"}
